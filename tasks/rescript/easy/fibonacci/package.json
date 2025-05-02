@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "rescript",
+    "build": "node init && rescript",
     "clean": "rescript clean",
-    "start": "rescript build -w"
+    "start": "node init && rescript build -w"
   },
   "keywords": [],
   "author": "",
